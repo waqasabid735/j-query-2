@@ -1,0 +1,8 @@
+body {
+  max-width: 500px;
+}
+
+/* spacing for delete button */
+.delete-btn {
+  float: right;
+}
